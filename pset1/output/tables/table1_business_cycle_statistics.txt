@@ -1,0 +1,25 @@
+======================================================================
+Table 1: Business Cycle Statistics (HP-filtered data)
+Replication of King & Rebelo (1999) with modern data (1947-2025)
+======================================================================
+
+          Variable  Std Dev (%)  Relative Std Dev  Corr(x,Y)  Autocorr
+            Output         1.63              1.00       1.00      0.79
+       Consumption         1.35              0.83       0.88      0.74
+        Investment         7.09              4.36       0.82      0.78
+             Hours         1.88              1.16       0.88      0.81
+      Productivity         0.89              0.55      -0.03      0.72
+         Real Wage         1.10              0.68      -0.10      0.73
+Real Interest Rate         1.33              0.82       0.07      0.81
+    Solow Residual         0.94              0.58       0.33      0.78
+
+======================================================================
+Notes:
+- All variables (except real interest rate) are logged before HP filtering
+- HP filter parameter lambda = 1600 (standard for quarterly data)
+- Cyclical components expressed as percentage deviations from trend
+- Std Dev (%) is the standard deviation of the cyclical component
+- Relative Std Dev is std dev relative to output
+- Corr(x,Y) is correlation with output
+- Autocorr is first-order autocorrelation
+======================================================================

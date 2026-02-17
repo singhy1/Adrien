@@ -1,0 +1,13 @@
+======================================================================
+HP-Filtered Business Cycle Data - Metadata
+======================================================================
+
+description: HP-filtered business cycle data for Econ 211b Problem Set 1b
+date_created: 2026-02-17 00:53:54
+hp_lambda: 1600
+capital_share_alpha: 0.33
+sample_start: 1947-01-01 00:00:00
+sample_end: 2025-07-01 00:00:00
+n_observations: 315
+n_variables: 12
+variables: ['Y', 'C', 'C_D', 'C_N', 'I', 'G', 'N', 'E', 'w', 'r', 'A', 'Y_per_N']

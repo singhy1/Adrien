@@ -1,0 +1,9 @@
+Variable,Std Dev (%),Relative Std Dev,"Corr(x,Y)",Autocorr
+Output,1.6258,1.0000,1.0000,0.7862
+Consumption,1.3523,0.8317,0.8780,0.7385
+Investment,7.0878,4.3595,0.8235,0.7808
+Hours,1.8784,1.1553,0.8816,0.8120
+Productivity,0.8872,0.5457,-0.0340,0.7154
+Real Wage,1.1036,0.6788,-0.1048,0.7282
+Real Interest Rate,1.3292,0.8176,0.0713,0.8104
+Solow Residual,0.9374,0.5766,0.3325,0.7774
